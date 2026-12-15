@@ -1,7 +1,7 @@
 {
   "name": "@iconscout/react-unicons-solid",
-  "version": "1.1.3",
-  "description": "4,500+ vector solid icons as easy to use React Components",
+  "version": "1.1.4",
+  "description": "180+ Unicons Solid icons by IconScout as React components",
   "main": "./lib/cjs/index.js",
   "module": "./index.js",
   "sideEffects": false,
@@ -18,20 +18,22 @@
   },
   "keywords": [
     "unicons",
-    "react-unicons-solid",
-    "icons",
     "iconscout",
-    "vector",
-    "icons"
+    "icons",
+    "svg-icons",
+    "solid",
+    "react",
+    "react-icons",
+    "react-unicons-solid"
   ],
   "author": "IconScout",
-  "license": "IconScout Digital License",
+  "license": "SEE LICENSE IN LICENSE",
   "bugs": {
     "url": "https://github.com/Iconscout/react-unicons-solid/issues"
   },
-  "homepage": "https://iconscout.com/unicons",
+  "homepage": "https://iconscout.com/unicons/solid-icons",
   "devDependencies": {
-    "@iconscout/unicons": "^4.0.7",
+    "@iconscout/unicons": "^4.3.0",
     "cheerio": "^1.0.0",
     "fs-plus": "^3.1.1",
     "uppercamelcase": "^3.0.0",
