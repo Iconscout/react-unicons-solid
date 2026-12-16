@@ -1,8 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 
-const UisSignalAlt3 = (props) => {
-  const { color, size, ...otherProps } = props
+const UisSignalAlt3 = ({ color = 'currentColor', size = 24, ...otherProps }) => {  
   return React.createElement('svg', {
     xmlns: 'http://www.w3.org/2000/svg',
     width: size,
@@ -18,11 +17,6 @@ const UisSignalAlt3 = (props) => {
 UisSignalAlt3.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
-};
-
-UisSignalAlt3.defaultProps = {
-  color: 'currentColor',
-  size: '24',
 };
 
 export default UisSignalAlt3;

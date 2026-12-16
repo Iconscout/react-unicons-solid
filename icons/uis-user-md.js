@@ -1,8 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 
-const UisUserMd = (props) => {
-  const { color, size, ...otherProps } = props
+const UisUserMd = ({ color = 'currentColor', size = 24, ...otherProps }) => {  
   return React.createElement('svg', {
     xmlns: 'http://www.w3.org/2000/svg',
     width: size,
@@ -18,11 +17,6 @@ const UisUserMd = (props) => {
 UisUserMd.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
-};
-
-UisUserMd.defaultProps = {
-  color: 'currentColor',
-  size: '24',
 };
 
 export default UisUserMd;

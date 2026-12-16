@@ -1,8 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 
-const UisArrowCircleDown = (props) => {
-  const { color, size, ...otherProps } = props
+const UisArrowCircleDown = ({ color = 'currentColor', size = 24, ...otherProps }) => {  
   return React.createElement('svg', {
     xmlns: 'http://www.w3.org/2000/svg',
     width: size,
@@ -18,11 +17,6 @@ const UisArrowCircleDown = (props) => {
 UisArrowCircleDown.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
-};
-
-UisArrowCircleDown.defaultProps = {
-  color: 'currentColor',
-  size: '24',
 };
 
 export default UisArrowCircleDown;
