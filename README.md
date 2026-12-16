@@ -57,7 +57,7 @@ To get access, [email us](mailto:support@iconscout.com?subject=Unicons%20Pro%20N
 | Package | For |
 |---|---|
 | [`@iconscout/unicons`](https://github.com/Iconscout/unicons) | Every style: web font, SVG modules, React and Vue 3 `UniIcon`, TypeScript types |
-| [`@iconscout/react-unicons`](https://github.com/Iconscout/react-unicons) | React, Line |
+| [`@iconscout/react-unicons`](https://github.com/Iconscout/react-unicons) | React, Line, TypeScript types |
 | [`@iconscout/react-unicons-thinline`](https://github.com/Iconscout/react-unicons-thinline) | React, Thin Line |
 | [`@iconscout/react-unicons-monochrome`](https://github.com/Iconscout/react-unicons-monochrome) | React, Monochrome |
 | [`@iconscout/vue-unicons`](https://github.com/Iconscout/vue-unicons) | Vue 2, Line |
