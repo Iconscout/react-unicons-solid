@@ -1,8 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 
-const UisClinicMedical = (props) => {
-  const { color, size, ...otherProps } = props
+const UisClinicMedical = ({ color = 'currentColor', size = 24, ...otherProps }) => {  
   return React.createElement('svg', {
     xmlns: 'http://www.w3.org/2000/svg',
     width: size,
@@ -18,11 +17,6 @@ const UisClinicMedical = (props) => {
 UisClinicMedical.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
-};
-
-UisClinicMedical.defaultProps = {
-  color: 'currentColor',
-  size: '24',
 };
 
 export default UisClinicMedical;

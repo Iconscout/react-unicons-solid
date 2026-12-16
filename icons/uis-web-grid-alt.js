@@ -1,8 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 
-const UisWebGridAlt = (props) => {
-  const { color, size, ...otherProps } = props
+const UisWebGridAlt = ({ color = 'currentColor', size = 24, ...otherProps }) => {  
   return React.createElement('svg', {
     xmlns: 'http://www.w3.org/2000/svg',
     width: size,
@@ -18,11 +17,6 @@ const UisWebGridAlt = (props) => {
 UisWebGridAlt.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
-};
-
-UisWebGridAlt.defaultProps = {
-  color: 'currentColor',
-  size: '24',
 };
 
 export default UisWebGridAlt;
